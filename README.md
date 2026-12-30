@@ -1,6 +1,6 @@
 # Floating Catchment Area (FCA) Methodology Lab
 
-**[Launch Interactive Lab](https://antares1611.github.io/cantho-healthcare-access_methodology/)**
+**[Launch Interactive Lab](https://antares1611.github.io/cantho-healthcare-accessibility_methodology/)**
 ## Overview
 An interactive visual tool demonstrating the evolution of Floating Catchment Area (FCA) spatial accessibility models—from **2SFCA** and **3SFCA** to **Huff-3SFCA** and **MHV3SFCA**. 
 
